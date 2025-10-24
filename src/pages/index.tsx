@@ -1,78 +1,107 @@
-import Image from "next/image";
-import { Geist, Geist_Mono } from "next/font/google";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Head from 'next/head'
 
 export default function Home() {
   return (
-    <div
-      className={`${geistSans.className} ${geistMono.className} flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black`}
-    >
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the index.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs/pages/getting-started?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+    <>
+      <Head>
+        <title>TrackSphere - Universal Tracking Platform</title>
+        <meta name="description" content="Track vehicles, fleets, containers, buses, parcels, pets, and more" />
+      </Head>
+
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+        {/* Header */}
+        <header className="bg-white shadow-sm border-b">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex justify-between items-center py-4">
+              <div className="flex items-center space-x-2">
+                <div className="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center">
+                  <span className="text-white font-bold text-sm">🎯</span>
+                </div>
+                <h1 className="text-2xl font-bold text-gray-900">TrackSphere</h1>
+              </div>
+              <nav className="flex space-x-8">
+                <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Dashboard</a>
+                <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Devices</a>
+                <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Analytics</a>
+                <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Settings</a>
+              </nav>
+              <button className="bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors">
+                Sign In
+              </button>
+            </div>
+          </div>
+        </header>
+
+        {/* Hero Section */}
+        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div className="text-center">
+            <h1 className="text-5xl font-bold text-gray-900 mb-6">
+              Universal Tracking Platform
+            </h1>
+            <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
+              Track vehicles, fleets, containers, buses, parcels, pets, and more with one simple platform. 
+              Advanced features made easy for everyone.
+            </p>
+            
+            {/* Stats */}
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
+              <div className="bg-white rounded-lg p-6 shadow-sm border">
+                <div className="text-2xl font-bold text-primary-600">100 KES</div>
+                <div className="text-gray-600">per month</div>
+              </div>
+              <div className="bg-white rounded-lg p-6 shadow-sm border">
+                <div className="text-2xl font-bold text-success-600">5+</div>
+                <div className="text-gray-600">Device Types</div>
+              </div>
+              <div className="bg-white rounded-lg p-6 shadow-sm border">
+                <div className="text-2xl font-bold text-warning-600">&lt;3s</div>
+                <div className="text-gray-600">Real-time Updates</div>
+              </div>
+              <div className="bg-white rounded-lg p-6 shadow-sm border">
+                <div className="text-2xl font-bold text-tracking-status-online">24/7</div>
+                <div className="text-gray-600">Monitoring</div>
+              </div>
+            </div>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <button className="bg-primary-600 text-white px-8 py-3 rounded-lg hover:bg-primary-700 transition-colors font-medium">
+                Get Started - Track Your First Device
+              </button>
+              <button className="border border-gray-300 text-gray-700 px-8 py-3 rounded-lg hover:bg-gray-50 transition-colors font-medium">
+                View Demo
+              </button>
+            </div>
+          </div>
+
+          {/* Features Preview */}
+          <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="bg-white p-6 rounded-lg shadow-sm border">
+              <div className="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+                <span className="text-primary-600 text-xl">🚗</span>
+              </div>
+              <h3 className="text-lg font-semibold mb-2">Vehicle Tracking</h3>
+              <p className="text-gray-600">Real-time GPS tracking with fuel monitoring and driver behavior analytics.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-lg shadow-sm border">
+              <div className="w-12 h-12 bg-success-100 rounded-lg flex items-center justify-center mb-4">
+                <span className="text-success-600 text-xl">📦</span>
+              </div>
+              <h3 className="text-lg font-semibold mb-2">Parcel Tracking</h3>
+              <p className="text-gray-600">End-to-end logistics tracking with temperature and shock monitoring.</p>
+            </div>
+            
+            <div className="bg-white p-6 rounded-lg shadow-sm border">
+              <div className="w-12 h-12 bg-warning-100 rounded-lg flex items-center justify-center mb-4">
+                <span className="text-warning-600 text-xl">👤</span>
+              </div>
+              <h3 className="text-lg font-semibold mb-2">Personal Safety</h3>
+              <p className="text-gray-600">Wearable trackers with SOS buttons and geofencing for loved ones.</p>
+            </div>
+          </div>
+        </main>
+      </div>
+    </>
+  )
 }
