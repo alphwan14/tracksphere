@@ -1,6 +1,19 @@
 import Head from 'next/head'
+import Link from 'next/link'
+import { useEffect } from 'react'
+import { useRouter } from 'next/router'
+import { useAuthStore } from '../store/auth'
 
 export default function Home() {
+  const router = useRouter()
+  const { isAuthenticated } = useAuthStore()
+
+  useEffect(() => {
+    // Send users to onboarding; authenticated users to dashboard
+    if (isAuthenticated) router.replace('/dashboard')
+    else router.replace('/login')
+  }, [isAuthenticated, router])
+
   return (
     <>
       <Head>
@@ -25,9 +38,9 @@ export default function Home() {
                 <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Analytics</a>
                 <a href="#" className="text-gray-600 hover:text-primary-600 font-medium">Settings</a>
               </nav>
-              <button className="bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors">
+              <Link href="/login" className="bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors">
                 Sign In
-              </button>
+              </Link>
             </div>
           </div>
         </header>
@@ -77,7 +90,8 @@ export default function Home() {
           {/* Features Preview */}
           <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div className="bg-white p-6 rounded-lg shadow-sm border">
-              <div className="w-12 h-12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
+              <div className="w-12 h
+              -12 bg-primary-100 rounded-lg flex items-center justify-center mb-4">
                 <span className="text-primary-600 text-xl">🚗</span>
               </div>
               <h3 className="text-lg font-semibold mb-2">Vehicle Tracking</h3>

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lincoln%20Alphwine/Desktop/tracksphere/web/src/pages/_app.tsx"],"sourcesContent":["import \"../styles/globals.css\";\nimport type { AppProps } from \"next/app\";\nimport { Toaster } from \"react-hot-toast\";\n\nexport default function App({ Component, pageProps }: AppProps) {\n  return (\n    <>\n      <Component {...pageProps} />\n      <Toaster position=\"top-center\" />\n    </>\n  );\n}"],"names":[],"mappings":";;;;;AAEA;;;;;;;;AAEe,SAAS,IAAI,EAAE,SAAS,EAAE,SAAS,EAAY;IAC5D,qBACE;;0BACE,qKAAC;gBAAW,GAAG,SAAS;;;;;;0BACxB,qKAAC,qJAAO;gBAAC,UAAS;;;;;;;;AAGxB","debugId":null}}]
+}

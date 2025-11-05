@@ -1,0 +1,280 @@
+[00:00:02.743] Server  LOG     
+[00:00:02.745] Server  LOG        We detected TypeScript in your project and created a tsconfig.json file for you.
+[00:00:04.287] Server  LOG      ✓ Ready in 3.5s
+[00:00:09.531] Server  LOG      ○ Compiling / ...
+[00:00:15.876] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:15.979] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:22.627] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:22.976] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:23.138] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:23.227] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:24.811] Server  ERROR    ⨯ ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:28.839] Browser ERROR   uncaughtError: Error: Cannot find module '@/styles/globals.css'
+[00:00:29.441] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:29.441] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:30.406] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:30.406] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:30.406] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:36.411] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:03:30.670] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:04:09.470] Browser ERROR   ./Desktop/tracksphere/web/src/pages/_app.tsx:1:1
+Module not found: Can't resolve '@/styles/globals.css'
+> 1 | import "@/styles/globals.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  2 | import type { AppProps } from "next/app";
+  3 | import { Toaster } from "react-hot-toast";
+  4 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:04:16.291] Server  LOG      ✓ Compiled in 2.7s
+[00:04:16.373] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:16.479] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:16.572] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:16.607] Server  WARN     ⚠ Fast Refresh had to perform a full reload when ./Desktop/tracksphere/web/src/pages/_app.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:04:16.615] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:21.331] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <PagesDevOverlayErrorBoundary>
+      <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+        <App pageProps={{}} Component={function Home} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+          <Home>
+            <Head>
+            <div className="min-h-scre...">
+              <header>
+              <main className="max-w-7xl ...">
+                <div>
+                <div className="mt-20 grid...">
+                  <div className="bg-white p...">
+                    <div
++                     className={"w-12 h\n              -12 bg-primary-100 rounded-lg flex items-center justify-cente..."}
+-                     className="w-12 h -12 bg-primary-100 rounded-lg flex items-center justify-center mb-4"
+                    >
+                    ...
+                  ...
+          ...
+        ...
+
+[00:04:24.305] Server  LOG      ○ Compiling /login ...
+[00:04:28.032] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <a> a 
+
+  ...
+    <PagesDevOverlayErrorBoundary>
+      <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+        <App pageProps={{}} Component={function DashboardIndex} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+          <DashboardIndex>
+            <div className="min-h-scre...">
+              <Head>
+              <header>
+              <main className="max-w-6xl ...">
+                <h2>
+                <p>
+                <div className="grid grid-...">
+                  <LinkComponent href="/dashboard...">
+>                   <a
+>                     ref={function}
+>                     onClick={function onClick}
+>                     onMouseEnter={function onMouseEnter}
+>                     onTouchStart={function onTouchStart}
+>                     href="/dashboard/vehicles"
+>                   >
+                      <motion.a whileHover={{y:-4}} className="block bg-w...">
+>                       <a
+>                         className="block bg-white border rounded-xl p-5 shadow-sm hover:shadow transition"
+>                         style={{}}
+>                         ref={function useMotionRef.useCallback}
+>                       >
+                  ...
+              ...
+          ...
+        ...
+
+[00:04:28.032] Browser ERROR   <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. a <a>
+[00:04:33.924] Browser ERROR   In HTML, %s cannot be a descendant of <%s>.
+This will cause a hydration error.%s <a> a 
+
+  ...
+    <PagesDevOverlayErrorBoundary>
+      <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+        <App pageProps={{}} Component={function DashboardIndex} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+          <DashboardIndex>
+            <div className="min-h-scre...">
+              <Head>
+              <header>
+              <main className="max-w-6xl ...">
+                <h2>
+                <p>
+                <div className="grid grid-...">
+                  <LinkComponent href="/dashboard...">
+>                   <a
+>                     ref={function}
+>                     onClick={function onClick}
+>                     onMouseEnter={function onMouseEnter}
+>                     onTouchStart={function onTouchStart}
+>                     href="/dashboard/vehicles"
+>                   >
+                      <motion.a whileHover={{y:-4}} className="block bg-w...">
+>                       <a
+>                         className="block bg-white border rounded-xl p-5 shadow-sm hover:shadow transition"
+>                         style={{}}
+>                         ref={function useMotionRef.useCallback}
+>                       >
+                  ...
+              ...
+          ...
+        ...
+
+[00:04:33.924] Browser ERROR   <%s> cannot contain a nested %s.
+See this log for the ancestor stack trace. a <a>

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 40, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lincoln%20Alphwine/Desktop/tracksphere/web/src/pages/_document.tsx"],"sourcesContent":["import { Html, Head, Main, NextScript } from \"next/document\";\n\nexport default function Document() {\n  return (\n    <Html lang=\"en\">\n      <Head />\n      <body className=\"antialiased\">\n        <Main />\n        <NextScript />\n      </body>\n    </Html>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,qKAAC,kKAAI;QAAC,MAAK;;0BACT,qKAAC,kKAAI;;;;;0BACL,qKAAC;gBAAK,WAAU;;kCACd,qKAAC,kKAAI;;;;;kCACL,qKAAC,wKAAU;;;;;;;;;;;;;;;;;AAInB","debugId":null}}]
+}
